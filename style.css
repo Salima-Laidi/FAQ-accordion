@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "Public Sans", sans-serif;
+    overflow: hidden;
+}
+:root{
+    --White : hsl(0, 100%, 100%);
+    --Purple_100: hsl(275, 100%, 97%);
+    --Purple_600: hsl(292, 16%, 49%);
+    --Purple_950: hsl(292, 42%, 14%);
+}
+body{
+    background: var(--Purple_100);
+}
+.background {
+    width: 100%;
+}
+.container{
+    background: var(--White);
+    padding: 50px 20px 20px;
+    width: 500px;
+    border-radius: 10px;
+    position: absolute;
+    top: 25%;
+    left: 35%;
+}
+.title{
+    width: 150px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+.title .icon{
+    width: 30px;
+}
+.title h1{
+    font-size: 2.5em;
+    font-weight: 800;
+    color: var(--Purple_950);
+}
+
+.question{
+    display: flex;
+    padding: 20px 10px;
+    align-items: center;
+}
+.question h6{
+    flex-grow: 1;
+    font-size: 14px;
+    color: var(--Purple_950);
+    transition: 0.3s;
+}
+.question h6:hover{
+    color: #9C27B0;
+    cursor: pointer;
+}
+
+.question .plus{
+    width: 20px;
+    flex-shrink: 0;  /*prevents the image from shrinking*/
+}
+
+p{
+    color: var(--Purple_600);
+    font-size: 12px;
+    line-height: 1.7;
+    padding: 0px 10px 20px;
+    display: none;
+}
+
+hr{
+    opacity: 10%;
+}
+
+@media (max-width: 375px) {
+    .container{
+        max-width: 90%;
+        left: 5%;
+        top: 10%;
+    }
+    .question h6{
+        margin-right: 20px;
+    }
+    
+}
